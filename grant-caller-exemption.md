@@ -1,4 +1,11 @@
+---
+ai-usage: ai-assisted
+---
+
 # Grant a caller an exemption
+
+> [!IMPORTANT]
+> The scripts in this repository are obsolete, and this page is retained for historical reference. Use [Application policies in the Microsoft Entra admin center](https://entra.microsoft.com/#view/Microsoft_AAD_RegisteredApps/AppPolicies.ReactView) to grant exceptions without downloading or running scripts. Select the relevant identifier URI restriction and follow [Grant an exception to a user or service](https://learn.microsoft.com/entra/identity/enterprise-apps/configure-app-management-policies#grant-an-exception-to-a-user-or-service), including its additional role requirements.
 
 Granting a caller an exemption involves three steps:
 
