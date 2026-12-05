@@ -1,4 +1,11 @@
+---
+ai-usage: ai-assisted
+---
+
 # Evaluate the impact of enabling identifier URI protection
+
+> [!IMPORTANT]
+> The scripts in this repository are obsolete. Use [Application policies in the Microsoft Entra admin center](https://entra.microsoft.com/#view/Microsoft_AAD_RegisteredApps/AppPolicies.ReactView) to check or configure identifier URI restrictions and exceptions. You don't need to download or run scripts. For current configuration steps and required roles, see [Configure app management policies](https://learn.microsoft.com/entra/identity/enterprise-apps/configure-app-management-policies). The workflow assessment guidance below remains available for reference.
 
 Microsoft recommends that all orgaizations enable the recently released [identifier URI protection](README.md).  However, enabling this policy may cause impact to admin and developer workflows in some organizations.  This page will describe how to identify impacted workflows, and recommendations on how to fix or exempt them, before enabling the policy.
 
