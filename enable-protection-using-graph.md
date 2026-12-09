@@ -1,4 +1,11 @@
+---
+ai-usage: ai-assisted
+---
+
 # Enable the restriction using Microsoft Graph
+
+> [!IMPORTANT]
+> The scripts in this repository are obsolete, and this page is retained for historical reference. You can enable the restriction directly in [Application policies in the Microsoft Entra admin center](https://entra.microsoft.com/#view/Microsoft_AAD_RegisteredApps/AppPolicies.ReactView), without downloading or running scripts. Select **Block identifier URIs without unique tenant identifiers** and follow the current [configuration instructions](https://learn.microsoft.com/entra/identity/enterprise-apps/configure-app-management-policies#enable-a-restriction-for-all-applications).
 
 To enable the restriction, make the following two requests in Microsoft Graph.
 

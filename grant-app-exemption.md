@@ -1,4 +1,11 @@
+---
+ai-usage: ai-assisted
+---
+
 # Grant an app an exemption
+
+> [!IMPORTANT]
+> The scripts in this repository are obsolete, and this page is retained for historical reference. Use [Application policies in the Microsoft Entra admin center](https://entra.microsoft.com/#view/Microsoft_AAD_RegisteredApps/AppPolicies.ReactView) to grant exceptions without downloading or running scripts. Select the relevant identifier URI restriction and follow [Grant an exception to an application](https://learn.microsoft.com/entra/identity/enterprise-apps/configure-app-management-policies#grant-an-exception-to-an-application).
 
 Granting an app an exemption involves two steps:
 
